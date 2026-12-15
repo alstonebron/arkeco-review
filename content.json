@@ -1,0 +1,1539 @@
+{
+ "labels": {
+  "baseOffering": "Core system",
+  "additionalOffering": "Add-on",
+  "scrollMessage": "Scroll to explore"
+ },
+ "phases": [
+  {
+   "type": "explore",
+   "menuLink": "The Storm",
+   "media": "p1",
+   "screens": [
+    {
+     "type": "intro",
+     "frame": [
+      3.75
+     ],
+     "badge": "Act 01",
+     "phaseTitle": [
+      "The",
+      "Storm"
+     ],
+     "pageLoad": "1storm",
+     "large": "Hurricane season is a when, not an if. One home keeps its lights on through the worst of the night. This is how it is rebuilt, from the roof down."
+    },
+    {
+     "type": "nodes",
+     "frame": [
+      7.8,
+      9.05
+     ],
+     "pageLoad": "1storm:step1",
+     "screenSummary": "Start with the roof and the backup that carries the house.",
+     "nodes": [
+      {
+       "pos": [
+        45,
+        45
+       ],
+       "title": "Impact-rated standing seam",
+       "linkClick": "ArkEco:Impact-ratedstandingseam",
+       "board": "/arkeco-review/media/products/insp_seam.png",
+       "boardAlt": "Impact-rated standing seam",
+       "content": "Storm sheeting runs straight off the slope, engineered to Florida's toughest wind standards.",
+       "deepDive": "StandingSeam",
+       "deepDiveLabel": "Inspect the build"
+      },
+      {
+       "pos": [
+        63,
+        62
+       ],
+       "title": "Whole-home backup",
+       "linkClick": "ArkEco:Whole-homebackup",
+       "board": "/arkeco-review/media/products/insp_battery.png",
+       "boardAlt": "Whole-home backup",
+       "content": "When the grid drops, the battery stack carries the house.",
+       "onsite": true,
+       "deepDive": "BatteryStack",
+       "deepDiveLabel": "Inspect the build"
+      },
+      {
+       "pos": [
+        28,
+        28
+       ],
+       "title": "Storm-rated array",
+       "linkClick": "ArkEco:Storm-ratedarray",
+       "board": "/arkeco-review/media/products/insp_seam.png",
+       "boardAlt": "Storm-rated array",
+       "content": "Panels engineered to the wind zone and flashed into the roof. Generation that survives the season."
+      }
+     ]
+    },
+    {
+     "type": "nodes",
+     "frame": [
+      11.8,
+      13.5
+     ],
+     "pageLoad": "1storm:step2",
+     "screenSummary": "Inside the power room: storage, control, and the car that runs on the same sun.",
+     "nodes": [
+      {
+       "pos": [
+        26,
+        40
+       ],
+       "title": "LFP battery stack",
+       "linkClick": "ArkEco:LFPbatterystack",
+       "board": "/arkeco-review/media/products/insp_battery.png",
+       "boardAlt": "LFP battery stack",
+       "content": "Modular LFP storage sized to the property. Final depth, round-trip efficiency and cycle life depend on the approved product sheet and system design.",
+       "onsite": true,
+       "deepDive": "BatteryStack",
+       "deepDiveLabel": "Open the parts"
+      },
+      {
+       "pos": [
+        60,
+        44
+       ],
+       "title": "Smart panel",
+       "linkClick": "ArkEco:Smartpanel",
+       "board": "/arkeco-review/media/products/insp_panel.png",
+       "boardAlt": "Smart panel",
+       "content": "Every circuit on one screen. UL 1741 PCS, NEMA 3R. Master electrical licence EC13012228.",
+       "onsite": true,
+       "deepDive": "SmartPanel",
+       "deepDiveLabel": "Open the parts"
+      },
+      {
+       "pos": [
+        93,
+        52
+       ],
+       "title": "Garage and EV",
+       "linkClick": "ArkEco:GarageandEV",
+       "board": "/arkeco-review/media/products/insp_v4.png",
+       "boardAlt": "Garage and EV",
+       "content": "Sun from roof to battery to wheels. No pump, no grid peak."
+      }
+     ]
+    },
+    {
+     "type": "exit",
+     "frame": [
+      20.2
+     ],
+     "button": "Scroll to The Grove"
+    }
+   ]
+  },
+  {
+   "type": "scroll",
+   "menuLink": "The Grove",
+   "button": "Scroll to The Home",
+   "pageLoad": "2grove",
+   "screens": [
+    {
+     "type": "introScreen",
+     "badge": "Act 02",
+     "phaseTitle": [
+      "The",
+      "Grove"
+     ],
+     "large": "Citrus rows, pumps and packhouses on localized clean generation. Land that works twice."
+    },
+    {
+     "type": "nodeDotPoints",
+     "media": "p2",
+     "badge": "Agrivoltaics",
+     "isFlipped": false,
+     "blocks": [
+      {
+       "frame": [
+        1
+       ],
+       "heading": "Dual-use rows",
+       "pageLoad": "2grove:agrivoltaics",
+       "content": "Elevated racking lifts panels above mature citrus so grove equipment still works the rows. Shade cools the fruit; the array feeds the load."
+      },
+      {
+       "frame": [
+        2
+       ],
+       "heading": "Row-lane clearance",
+       "pageLoad": "2grove:agrivoltaics",
+       "content": "Rack height is set from the tallest implement, not from a catalogue, so harvest never waits on the structure."
+      },
+      {
+       "frame": [
+        3
+       ],
+       "heading": "Packhouse roof",
+       "pageLoad": "2grove:agrivoltaics",
+       "content": "The packhouse roof doubles as the biggest power plant on the property."
+      },
+      {
+       "frame": [
+        4
+       ],
+       "heading": "Cold storage that holds",
+       "pageLoad": "2grove:agrivoltaics",
+       "content": "Battery yards keep the harvest cold from grove to truck. Inventory never knows the grid flickered."
+      },
+      {
+       "frame": [
+        5
+       ],
+       "heading": "Pump station",
+       "pageLoad": "2grove:agrivoltaics",
+       "content": "Irrigation pumps draw their own power. The fields wake up before you do."
+      }
+     ]
+    },
+    {
+     "type": "breakHeading",
+     "icon": "/arkeco-review/ui/bolt.svg",
+     "iconAlt": "Bolt icon",
+     "heading": "Onsite generation needs:"
+    },
+    {
+     "type": "deepDiveFeature",
+     "heading": "Cold storage, uninterrupted",
+     "content": "A packhouse load is unforgiving: compressors cycle hard and every minute off the grid costs product. We size storage to the dock schedule, then commission against it.",
+     "pageLoad": "2grove:coldchain",
+     "buttonLabel": "Open the cold-chain parts",
+     "deepDive": "ColdStorage"
+    }
+   ]
+  },
+  {
+   "type": "explore",
+   "menuLink": "The Home",
+   "media": "p3",
+   "screens": [
+    {
+     "type": "intro",
+     "frame": [
+      2
+     ],
+     "badge": "Act 03",
+     "phaseTitle": [
+      "The",
+      "Home"
+     ],
+     "pageLoad": "3home",
+     "large": "A waterfront house that holds its own after the storm. Roof, pergola, power room and panel, readable in a single look."
+    },
+    {
+     "type": "nodes",
+     "frame": [
+      4.2,
+      6.0
+     ],
+     "pageLoad": "3home:step1",
+     "screenSummary": "The envelope and the array do the first half of the work.",
+     "nodes": [
+      {
+       "pos": [
+        40,
+        45
+       ],
+       "title": "Standing seam + vented ridge",
+       "linkClick": "ArkEco:Standingseam+ventedridge",
+       "board": "/arkeco-review/media/products/insp_seam.png",
+       "boardAlt": "Standing seam + vented ridge",
+       "content": "Impact-rated sheeting, vented ridge, flashed penetrations. The roof is the first storm defence and the last thing to fail.",
+       "deepDive": "StandingSeam",
+       "deepDiveLabel": "Inspect the build"
+      },
+      {
+       "pos": [
+        63,
+        30
+       ],
+       "title": "Solar pergola",
+       "linkClick": "ArkEco:Solarpergola",
+       "board": "/arkeco-review/media/products/insp_agri.png",
+       "boardAlt": "Solar pergola",
+       "content": "Shade you can sit under, generation above it. The pergola is structure and plant in one."
+      }
+     ]
+    },
+    {
+     "type": "nodes",
+     "frame": [
+      9.2,
+      10.2
+     ],
+     "pageLoad": "3home:step2",
+     "screenSummary": "Control, storage and shelter, all in the same room.",
+     "nodes": [
+      {
+       "pos": [
+        25,
+        25
+       ],
+       "title": "Smart load panel",
+       "linkClick": "ArkEco:Smartloadpanel",
+       "board": "/arkeco-review/media/products/insp_panel.png",
+       "boardAlt": "Smart load panel",
+       "content": "Decides what runs and for how long. Every circuit, one tap.",
+       "onsite": true,
+       "deepDive": "SmartPanel",
+       "deepDiveLabel": "Open the parts"
+      },
+      {
+       "pos": [
+        55,
+        26
+       ],
+       "title": "Standby generator",
+       "linkClick": "ArkEco:Standbygenerator",
+       "board": "/arkeco-review/media/products/insp_generator.png",
+       "boardAlt": "Standby generator",
+       "content": "Long-duration backup coordinated with the stored-energy system; runtime depends on load profile and fuel supply."
+      },
+      {
+       "pos": [
+        72,
+        45
+       ],
+       "title": "Battery wall",
+       "linkClick": "ArkEco:Batterywall",
+       "board": "/arkeco-review/media/products/insp_battery.png",
+       "boardAlt": "Battery wall",
+       "content": "Wall cabinet, modules, base. Expandable in module steps rather than a forklift upgrade.",
+       "onsite": true,
+       "deepDive": "BatteryStack",
+       "deepDiveLabel": "Open the parts"
+      },
+      {
+       "pos": [
+        20,
+        53
+       ],
+       "title": "EV charger",
+       "linkClick": "ArkEco:EVcharger",
+       "board": "/arkeco-review/media/products/insp_v4.png",
+       "boardAlt": "EV charger",
+       "content": "Sun to battery to wheels, no pump in between."
+      }
+     ]
+    },
+    {
+     "type": "exit",
+     "frame": [
+      13.0,
+      15
+     ],
+     "button": "Scroll to The Grid"
+    }
+   ]
+  },
+  {
+   "type": "horizontal",
+   "menuLink": "The Grid",
+   "button": "Scroll to Edenstead",
+   "pageLoad": "4grid",
+   "screens": [
+    {
+     "type": "introScreen",
+     "badge": "Act 04",
+     "phaseTitle": [
+      "The",
+      "Grid"
+     ],
+     "large": "The commercial corridor: canopies, freezer rooms, a battery room. The street that stays on."
+    },
+    {
+     "type": "imageBreak",
+     "media": "p4"
+    },
+    {
+     "type": "nodeDotRail",
+     "toggle1": "Retail",
+     "toggle2": "Logistics",
+     "blocks": [
+      {
+       "onsite": true,
+       "pageLoad": "4grid:retail",
+       "number": "01",
+       "heading": "DC fast charging",
+       "content": "High-power liquid-cooled charging posts, sized to the site and approved equipment"
+      },
+      {
+       "onsite": true,
+       "pageLoad": "4grid:retail",
+       "number": "",
+       "heading": "Canopy solar",
+       "content": "The canopy shades the car and generates over it. Same structure, two jobs."
+      },
+      {
+       "onsite": true,
+       "pageLoad": "4grid:retail",
+       "number": "02",
+       "heading": "Store on standby",
+       "content": "Battery holds the case line and the till through a sag. The store keeps trading while the block resets."
+      },
+      {
+       "onsite": true,
+       "pageLoad": "4grid:retail",
+       "number": "03",
+       "heading": "Freezer on battery",
+       "content": "A grocery freezer room on storage runs through the outage. That is stock, not heroics."
+      },
+      {
+       "onsite": true,
+       "pageLoad": "4grid:logistics",
+       "number": "04",
+       "heading": "Big-box roof + parking canopy",
+       "content": "Rooftop array and lot canopy on one service, one switchgear, one commissioning."
+      },
+      {
+       "onsite": true,
+       "pageLoad": "4grid:logistics",
+       "number": "05",
+       "heading": "Battery room",
+       "content": "Liquid-cooled racks behind a two-hour wall, with the same metering as the main service."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "explore",
+   "menuLink": "Edenstead",
+   "media": "p5",
+   "screens": [
+    {
+     "type": "intro",
+     "frame": [
+      2.65
+     ],
+     "badge": "Act 05",
+     "phaseTitle": [
+      "Edenstead"
+     ],
+     "pageLoad": "5edenstead",
+     "large": "Food, water and power in one closed loop. A duplex homestead that runs itself, drawn by the client before we priced a single part."
+    },
+    {
+     "type": "nodes",
+     "frame": [
+      2.65,
+      3.65
+     ],
+     "pageLoad": "5edenstead:step1",
+     "screenSummary": "The loop, in order: harvest the sun, catch the rain, grow the food, store the surplus.",
+     "nodes": [
+      {
+       "pos": [
+        72,
+        33
+       ],
+       "title": "Roof as plant",
+       "linkClick": "ArkEco:Roofasplant",
+       "board": "/arkeco-review/media/products/hub_diorama.png",
+       "boardAlt": "Roof as plant",
+       "content": "The duplex roof is the generation surface. The same drawing sets the roof, the array and the battery bay.",
+       "onsite": true
+      },
+      {
+       "pos": [
+        45,
+        55
+       ],
+       "title": "Rainwater collection and filtration",
+       "linkClick": "ArkEco:Rainwatercollectionandfiltration",
+       "board": "/arkeco-review/media/products/insp_homestead.png",
+       "boardAlt": "Rainwater collection and filtration",
+       "content": "Catch, filter, store. Irrigation and domestic supply draw from the cistern first."
+      },
+      {
+       "pos": [
+        42,
+        30
+       ],
+       "title": "Aquaponics",
+       "linkClick": "ArkEco:Aquaponics",
+       "board": "/arkeco-review/media/products/insp_agri.png",
+       "boardAlt": "Aquaponics",
+       "content": "Fish and beds on one loop. The pump is the critical load, so it sits on the backed-up panel."
+      },
+      {
+       "pos": [
+        65,
+        35
+       ],
+       "title": "Site plan, quarter acre",
+       "linkClick": "ArkEco:Siteplan,quarteracre",
+       "board": "/arkeco-review/media/art/edenstead-plan.jpg",
+       "boardAlt": "Site plan, quarter acre",
+       "content": "Fruit trees, beds, pergolas and the roof-lift plan. Everything on one board.",
+       "deepDive": "SitePlan",
+       "deepDiveLabel": "Open the plan"
+      }
+     ]
+    },
+    {
+     "type": "exit",
+     "frame": [
+      5.0
+     ],
+     "button": "Scroll to the World Map"
+    }
+   ]
+  },
+  {
+   "type": "scroll",
+   "isStatic": true,
+   "menuLink": "World Map",
+   "button": "Scroll to pick a place",
+   "pageLoad": "6map",
+   "screens": [
+    {
+     "type": "introScreen",
+     "frame": [
+      0
+     ],
+     "media": "p6",
+     "badge": "Five counties",
+     "phaseTitle": [
+      "Pick",
+      "your street"
+     ],
+     "large": "Broward, Collier, Lee, Hendry, Palm Beach. Where we build, and what we build there."
+    }
+   ]
+  },
+  {
+   "type": "explore",
+   "media": "p6",
+   "screens": [
+    {
+     "type": "nodes",
+     "media": "p6",
+     "frame": [
+      0
+     ],
+     "screenSummary": "",
+     "isTour": true,
+     "pageLoad": "6map:pick",
+     "nodes": [
+      {
+       "pos": [
+        46,
+        45
+       ],
+       "title": "The Home — Fort Myers",
+       "tourLocation": "Home"
+      },
+      {
+       "pos": [
+        39,
+        33
+       ],
+       "title": "The Grove — Arcadia",
+       "tourLocation": "Grove"
+      },
+      {
+       "pos": [
+        80,
+        36
+       ],
+       "title": "The Grid — Miami corridor",
+       "tourLocation": "Grid"
+      },
+      {
+       "pos": [
+        59,
+        59
+       ],
+       "title": "Edenstead — Estero",
+       "tourLocation": "Edenstead"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tour": {
+  "Home": {
+   "thumb": "/arkeco-review/media/products/coast_3.png",
+   "media": "p3",
+   "frames": [
+    0
+   ],
+   "pageLoad": "6map:home",
+   "blocks": [
+    {
+     "heading": "Coastal retrofit",
+     "id": "coas",
+     "content": "Impact roof, pergola, power room and panel on one property. Read the whole house in one look."
+    }
+   ]
+  },
+  "Grove": {
+   "thumb": "/arkeco-review/media/products/insp_agri.png",
+   "media": "p2",
+   "frames": [
+    0
+   ],
+   "pageLoad": "6map:grove",
+   "blocks": [
+    {
+     "heading": "Agrivoltaic rows",
+     "id": "grov",
+     "content": "Dual-use land with implement clearance and packhouse generation."
+    }
+   ]
+  },
+  "Grid": {
+   "thumb": "/arkeco-review/media/products/insp_station.png",
+   "media": "p4",
+   "frames": [
+    0
+   ],
+   "pageLoad": "6map:grid",
+   "blocks": [
+    {
+     "heading": "Commercial corridor",
+     "id": "grid",
+     "content": "Canopies, freezer rooms and a battery room, one switchgear at a time."
+    }
+   ]
+  },
+  "Edenstead": {
+   "thumb": "/arkeco-review/media/art/edenstead-hero.jpg",
+   "media": "p5",
+   "frames": [
+    0
+   ],
+   "pageLoad": "6map:eden",
+   "blocks": [
+    {
+     "heading": "Closed-loop homestead",
+     "id": "eden",
+     "content": "Food, water and power in one loop, on the client's own plan."
+    }
+   ]
+  }
+ },
+ "deepDives": {
+  "BatteryStack": {
+   "title": "LFP battery wall",
+   "intro": "Modular LFP storage sized to the property. Final depth, round-trip efficiency and cycle life depend on the approved product sheet and system design.",
+   "color": "#ffc20e",
+   "pageLoad": "deepdive:battery",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Parts",
+     "rows": [
+      [
+       "Wall cabinet",
+       "NEMA 3R enclosure, wall-mounted, serviceable from the front"
+      ],
+      [
+       "Module 1-2",
+       "LFP modules, serviceable, final cycle-life rating to be confirmed on the approved product sheet"
+      ],
+      [
+       "Base",
+       "Ballast footing, no pad required indoors"
+      ],
+      [
+       "BMS",
+       "Cell balancing, breaker interlock, SoC reporting to the panel"
+      ]
+     ]
+    },
+    {
+     "type": "textblock",
+     "title": "3D",
+     "content": "<p>The exploded model opens in the inspection viewer (GLB, 4 named parts).</p>"
+    }
+   ]
+  },
+  "SmartPanel": {
+   "title": "Smart load panel",
+   "intro": "UL 1741 PCS, NEMA 3R. Every circuit visible and controllable.",
+   "color": "#3fd8a0",
+   "pageLoad": "deepdive:panel",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Parts",
+     "rows": [
+      [
+       "Enclosure",
+       "NEMA 3R, 200 A bus"
+      ],
+      [
+       "Controller",
+       "Circuit-level metering and relay"
+      ],
+      [
+       "Gateway",
+       "Local API, no cloud dependency"
+      ],
+      [
+       "Interlock",
+       "Generator and grid break-before-make"
+      ]
+     ]
+    }
+   ]
+  },
+  "StandingSeam": {
+   "title": "Standing seam roof",
+   "intro": "Impact-rated sheeting, vented ridge, flashed penetrations.",
+   "color": "#f6f7f3",
+   "pageLoad": "deepdive:seam",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Parts",
+     "rows": [
+      [
+       "Seam",
+       "Mechanically seamed, 24 ga"
+      ],
+      [
+       "Clip mount",
+       "Concealed clip, thermal break"
+      ],
+      [
+       "Deck seal",
+       "Peel-and-stick underlayment"
+      ],
+      [
+       "Vented ridge",
+       "Balanced intake at soffit"
+      ]
+     ]
+    }
+   ]
+  },
+  "ColdStorage": {
+   "title": "Cold chain that holds",
+   "intro": "Storage sized to the dock schedule, commissioned against it.",
+   "color": "#4fd8e0",
+   "pageLoad": "deepdive:cold",
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Parts",
+     "rows": [
+      [
+       "Rack",
+       "Liquid-cooled, 2-hour wall"
+      ],
+      [
+       "Compressor feed",
+       "Dedicated backed-up circuit"
+      ],
+      [
+       "Gateway",
+       "Temperature and SoC telemetry"
+      ],
+      [
+       "Alarm",
+       "Local + SMS on excursion"
+      ]
+     ]
+    }
+   ]
+  },
+  "SitePlan": {
+   "title": "Edenstead site plan",
+   "intro": "The client's own board: solar, panel, rain, aquaponics, quarter acre.",
+   "color": "#ffc20e",
+   "pageLoad": "deepdive:plan",
+   "blocks": [
+    {
+     "type": "textblock",
+     "title": "The board",
+     "content": "<img src='/arkeco-review/media/art/edenstead-plan.jpg' alt='Edenstead site plan board' style='width:100%;height:auto;border-radius:.6rem'/arkeco-review/>"
+    },
+    {
+     "type": "textblock",
+     "title": "",
+     "content": "<p>Roof-lift unfold: the camera rises to a nadir plan and the four system callouts light in sequence. This is the signature moment of the site and belongs to Act 05, not to a modal.</p>"
+    }
+   ]
+  },
+  "Contact": {
+   "title": "Ready to talk to a builder?",
+   "intro": "Tell us the address and the load. We will tell you what it takes.",
+   "color": "#3fd8a0",
+   "pageLoad": "7contact",
+   "blocks": [
+    {
+     "type": "contactForm"
+    },
+    {
+     "type": "textblock",
+     "title": "",
+     "content": "By sending, you agree to be contacted about this enquiry. Master electrical licence EC13012228."
+    }
+   ]
+  }
+ },
+ "media": [
+  {
+   "id": "p1",
+   "type": "video",
+   "src": [
+    "/arkeco-review/media/vids/storm.mp4#t=0.1",
+    "Hurricane night at the home"
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "imageSequence",
+   "srcs": [
+    [
+     "/arkeco-review/media/seq/p2/s0001.webp",
+     "p2 frame 1"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0002.webp",
+     "p2 frame 2"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0003.webp",
+     "p2 frame 3"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0004.webp",
+     "p2 frame 4"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0005.webp",
+     "p2 frame 5"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0006.webp",
+     "p2 frame 6"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0007.webp",
+     "p2 frame 7"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0008.webp",
+     "p2 frame 8"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0009.webp",
+     "p2 frame 9"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0010.webp",
+     "p2 frame 10"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0011.webp",
+     "p2 frame 11"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0012.webp",
+     "p2 frame 12"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0013.webp",
+     "p2 frame 13"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0014.webp",
+     "p2 frame 14"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0015.webp",
+     "p2 frame 15"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0016.webp",
+     "p2 frame 16"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0017.webp",
+     "p2 frame 17"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0018.webp",
+     "p2 frame 18"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0019.webp",
+     "p2 frame 19"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0020.webp",
+     "p2 frame 20"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0021.webp",
+     "p2 frame 21"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0022.webp",
+     "p2 frame 22"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0023.webp",
+     "p2 frame 23"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0024.webp",
+     "p2 frame 24"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0025.webp",
+     "p2 frame 25"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0026.webp",
+     "p2 frame 26"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0027.webp",
+     "p2 frame 27"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0028.webp",
+     "p2 frame 28"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0029.webp",
+     "p2 frame 29"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0030.webp",
+     "p2 frame 30"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0031.webp",
+     "p2 frame 31"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0032.webp",
+     "p2 frame 32"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0033.webp",
+     "p2 frame 33"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0034.webp",
+     "p2 frame 34"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0035.webp",
+     "p2 frame 35"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0036.webp",
+     "p2 frame 36"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0037.webp",
+     "p2 frame 37"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0038.webp",
+     "p2 frame 38"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0039.webp",
+     "p2 frame 39"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0040.webp",
+     "p2 frame 40"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0041.webp",
+     "p2 frame 41"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0042.webp",
+     "p2 frame 42"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0043.webp",
+     "p2 frame 43"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0044.webp",
+     "p2 frame 44"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0045.webp",
+     "p2 frame 45"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0046.webp",
+     "p2 frame 46"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0047.webp",
+     "p2 frame 47"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0048.webp",
+     "p2 frame 48"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0049.webp",
+     "p2 frame 49"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0050.webp",
+     "p2 frame 50"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0051.webp",
+     "p2 frame 51"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0052.webp",
+     "p2 frame 52"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0053.webp",
+     "p2 frame 53"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0054.webp",
+     "p2 frame 54"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0055.webp",
+     "p2 frame 55"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0056.webp",
+     "p2 frame 56"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0057.webp",
+     "p2 frame 57"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0058.webp",
+     "p2 frame 58"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0059.webp",
+     "p2 frame 59"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0060.webp",
+     "p2 frame 60"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0061.webp",
+     "p2 frame 61"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0062.webp",
+     "p2 frame 62"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0063.webp",
+     "p2 frame 63"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0064.webp",
+     "p2 frame 64"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0065.webp",
+     "p2 frame 65"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0066.webp",
+     "p2 frame 66"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0067.webp",
+     "p2 frame 67"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0068.webp",
+     "p2 frame 68"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0069.webp",
+     "p2 frame 69"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0070.webp",
+     "p2 frame 70"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0071.webp",
+     "p2 frame 71"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0072.webp",
+     "p2 frame 72"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0073.webp",
+     "p2 frame 73"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0074.webp",
+     "p2 frame 74"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0075.webp",
+     "p2 frame 75"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0076.webp",
+     "p2 frame 76"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0077.webp",
+     "p2 frame 77"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0078.webp",
+     "p2 frame 78"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0079.webp",
+     "p2 frame 79"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0080.webp",
+     "p2 frame 80"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0081.webp",
+     "p2 frame 81"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0082.webp",
+     "p2 frame 82"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0083.webp",
+     "p2 frame 83"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0084.webp",
+     "p2 frame 84"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0085.webp",
+     "p2 frame 85"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0086.webp",
+     "p2 frame 86"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0087.webp",
+     "p2 frame 87"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0088.webp",
+     "p2 frame 88"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0089.webp",
+     "p2 frame 89"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0090.webp",
+     "p2 frame 90"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0091.webp",
+     "p2 frame 91"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0092.webp",
+     "p2 frame 92"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0093.webp",
+     "p2 frame 93"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0094.webp",
+     "p2 frame 94"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0095.webp",
+     "p2 frame 95"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0096.webp",
+     "p2 frame 96"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0097.webp",
+     "p2 frame 97"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0098.webp",
+     "p2 frame 98"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0099.webp",
+     "p2 frame 99"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0100.webp",
+     "p2 frame 100"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0101.webp",
+     "p2 frame 101"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0102.webp",
+     "p2 frame 102"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0103.webp",
+     "p2 frame 103"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0104.webp",
+     "p2 frame 104"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0105.webp",
+     "p2 frame 105"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0106.webp",
+     "p2 frame 106"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0107.webp",
+     "p2 frame 107"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0108.webp",
+     "p2 frame 108"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0109.webp",
+     "p2 frame 109"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0110.webp",
+     "p2 frame 110"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0111.webp",
+     "p2 frame 111"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0112.webp",
+     "p2 frame 112"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0113.webp",
+     "p2 frame 113"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0114.webp",
+     "p2 frame 114"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0115.webp",
+     "p2 frame 115"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0116.webp",
+     "p2 frame 116"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0117.webp",
+     "p2 frame 117"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0118.webp",
+     "p2 frame 118"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0119.webp",
+     "p2 frame 119"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0120.webp",
+     "p2 frame 120"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0121.webp",
+     "p2 frame 121"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0122.webp",
+     "p2 frame 122"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0123.webp",
+     "p2 frame 123"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0124.webp",
+     "p2 frame 124"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0125.webp",
+     "p2 frame 125"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0126.webp",
+     "p2 frame 126"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0127.webp",
+     "p2 frame 127"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0128.webp",
+     "p2 frame 128"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0129.webp",
+     "p2 frame 129"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0130.webp",
+     "p2 frame 130"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0131.webp",
+     "p2 frame 131"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0132.webp",
+     "p2 frame 132"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0133.webp",
+     "p2 frame 133"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0134.webp",
+     "p2 frame 134"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0135.webp",
+     "p2 frame 135"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0136.webp",
+     "p2 frame 136"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0137.webp",
+     "p2 frame 137"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0138.webp",
+     "p2 frame 138"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0139.webp",
+     "p2 frame 139"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0140.webp",
+     "p2 frame 140"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0141.webp",
+     "p2 frame 141"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0142.webp",
+     "p2 frame 142"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0143.webp",
+     "p2 frame 143"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0144.webp",
+     "p2 frame 144"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0145.webp",
+     "p2 frame 145"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0146.webp",
+     "p2 frame 146"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0147.webp",
+     "p2 frame 147"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0148.webp",
+     "p2 frame 148"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0149.webp",
+     "p2 frame 149"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0150.webp",
+     "p2 frame 150"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0151.webp",
+     "p2 frame 151"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0152.webp",
+     "p2 frame 152"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0153.webp",
+     "p2 frame 153"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0154.webp",
+     "p2 frame 154"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0155.webp",
+     "p2 frame 155"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0156.webp",
+     "p2 frame 156"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0157.webp",
+     "p2 frame 157"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0158.webp",
+     "p2 frame 158"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0159.webp",
+     "p2 frame 159"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0160.webp",
+     "p2 frame 160"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0161.webp",
+     "p2 frame 161"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0162.webp",
+     "p2 frame 162"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0163.webp",
+     "p2 frame 163"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0164.webp",
+     "p2 frame 164"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0165.webp",
+     "p2 frame 165"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0166.webp",
+     "p2 frame 166"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0167.webp",
+     "p2 frame 167"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0168.webp",
+     "p2 frame 168"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0169.webp",
+     "p2 frame 169"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0170.webp",
+     "p2 frame 170"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0171.webp",
+     "p2 frame 171"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0172.webp",
+     "p2 frame 172"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0173.webp",
+     "p2 frame 173"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0174.webp",
+     "p2 frame 174"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0175.webp",
+     "p2 frame 175"
+    ],
+    [
+     "/arkeco-review/media/seq/p2/s0176.webp",
+     "p2 frame 176"
+    ]
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "video",
+   "src": [
+    "/arkeco-review/media/vids/home.mp4#t=0.1",
+    "Coastal home at dusk"
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "video",
+   "src": [
+    "/arkeco-review/media/vids/grid.mp4#t=0.1",
+    "Commercial corridor"
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "video",
+   "src": [
+    "/arkeco-review/media/vids/edenstead.mp4#t=0.1",
+    "Edenstead homestead"
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "video",
+   "src": [
+    "/arkeco-review/media/vids/map.mp4#t=0.1",
+    "Five-county relief map"
+   ]
+  }
+ ]
+}

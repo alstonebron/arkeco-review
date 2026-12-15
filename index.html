@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html class="loading-page flip-nav" lang="en">
+    <head>
+        <script>
+        // ARK ECO stage marker; updates from the engine's visible phase label.
+        window.addEventListener('DOMContentLoaded', function () {
+          var mark = document.createElement('div');
+          mark.id = 'ark-stage-mark';
+          mark.setAttribute('aria-live', 'polite');
+          mark.textContent = 'ARK ECO / FIELD NOTES';
+          document.body.appendChild(mark);
+          var label = document.getElementById('menu-phase-label');
+          if (label) {
+            new MutationObserver(function () {
+              mark.textContent = 'ARK ECO / ' + (label.textContent || 'FIELD NOTES').trim();
+            }).observe(label, { childList: true, subtree: true, characterData: true });
+          }
+        });
+        </script>
+        <script type="module" src="/arkeco-review/dist/arkeco-polish.js"></script>
+        <script src="/arkeco-review/dist/arkeco-atlas.js" defer></script>
+        <!-- ARK ECO cinematic build. The interaction engine, content model and media are local to this project. -->
+
+        <title>ARK ECO | The Frontier of Sustainable Construction</title>
+        <meta name="description" content="Roofing, solar, battery storage and storm recovery across five Florida counties. Built for the bad season.">
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+        <link rel="preload" href="/arkeco-review/dist/style.min.css" as="style">
+        <link rel="preload" href="/arkeco-review/dist/scripts.min.js" as="script" >
+
+        <link rel="stylesheet" type="text/css" href="/arkeco-review/dist/style.min.css">
+        <meta name="mobile-web-app-capable" content="yes">
+
+        <link rel="icon" type="image/png" href="/arkeco-review/ui/arkeco-logo.png" />
+        <link rel="stylesheet" type="text/css" href="/arkeco-review/dist/arkeco-skin.css">
+
+        <meta property="og:title" content="ARK ECO | Built for the bad season">
+        <meta property="og:description" content="ARK ECO builds roofs, solar, storage and storm recovery for Florida property across five counties.">
+        <meta property="og:image" content="/arkeco-review/images/og.png">
+        <meta property="og:url" content="https://arkecoconstruction.com/">
+        <meta property="og:type" content="website">
+
+        <script>var dataLayerInternal = {};</script>
+
+        
+    </head>
+    <body>
+
+
+        <nav class="nav" id="nav">
+            <div class="nav__logo tabme" id="nav-logo">
+                <img class="brandMark" src="/arkeco-review/ui/arkeco-logo.png" alt="ARK ECO" />
+                <span class="title">ARK ECO</span>
+            </div>
+            <div class="nav__right">
+                <div class="nav__power tooltipHover" id="tab-power">
+                    <span><img src="/arkeco-review/ui/onsite_node.svg" alt="On site generation icon"></span>
+                    <span>What is BYOP?</span>
+                    <div class="nav__powerTooltip tooltip">
+                        <p>Bring Your Own Power (BYOP):<br/> onsite generation and storage sized to the property, so the house rides out the outage.</p>
+                    </div>
+                </div>
+                <div class="nav__menu" id="nav-menu">
+                    <div class="nav__menuLabel" id="menu-label" aria-label="Menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-inner">
+                        <span class="nav__phaseCircle" id="menu-phase-number">0</span>
+                        <span class="nav__phaseLabel" id="menu-phase-label">Menu</span>
+                    </div>
+                    
+                    <div class="nav__menuIcon tabme" id="menu-icon">
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="nav__menuBG" id="menu-bg"></div>
+
+                     <div class="nav__menuContent" id="menu-inner" >
+                        <ul class="nav__menuLinks" id="menu-links"></ul>
+                        <div class="nav__menuContact">
+                            <span class="nav__menuContactButton" id="menu-contact">
+                                <span>
+                                    <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1.56579 0.5H3.65789L4.72368 3.14474L3.42105 3.93421C3.97368 5.07895 4.92105 5.98684 6.06579 6.57895L6.85526 5.27632L9.5 6.34211V8.43421C9.5 9.02632 9.02632 9.5 8.43421 9.5C4.13158 9.18421 0.776316 5.82895 0.5 1.56579C0.5 0.973684 0.973684 0.5 1.56579 0.5Z" stroke="black" class="stroke" stroke-miterlimit="5.3333" stroke-linecap="round" stroke-linejoin="round"/arkeco-review/>
+                                    </svg>
+                                </span>
+                                <span> Get in Touch </span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div> 
+
+        </nav>
+
+        <div class="progress" id="progress">
+            
+        </div>
+
+        <div id="base-focus"></div>
+
+        <div class="loadingScreen" id="loading">
+            <div class="loadingScreen__inner">
+                <div class="loadingScreen__spinner">
+                    
+                    <img class="brandMark" src="/arkeco-review/ui/arkeco-logo.png" alt="ARK ECO" />
+
+                    <p>
+                        <span class="line"><span class="linner">The Frontier</span></span>
+                        <span class="line"><span class="linner">of Sustainable Construction</span></span>
+                    </p>
+                </div>
+                <span class="loadingScreen__progress" id="loading-progress"></span>
+                <button class="loadingScreen__button button yellowButton" id="enter-button" role="button" tabindex="0">Enter Site</button>
+            </div>
+        </div>
+
+        <div class="startScreen" id="start">
+
+            <div class="startScreen__top" id="start-top">
+                <div class="startScreen__topContent" id="start-top-content">
+                    <h1 class="startScreen__title phaseTitle anim anim-delay-5 u-hideMobile">
+                        <span class="line"><span class="inner">The grid drops.</span></span> 
+                        <span class="line"><span class="inner">The house holds.</span></span> 
+                    </h1>
+                    <p class="startScreen__title phaseTitle anim anim-delay-5 u-showMobile">
+                        <span class="line"><span class="inner">The</span></span><span class="line"><span class="inner">grid drops.</span></span><span class="line"><span class="inner">The</span></span><span class="line"><span class="inner">house holds.</span></span> 
+                    </p>
+                    <p class="startScreen__paragraph paragraph anim fadeUp anim-delay-5"> Roof, solar, storage and storm recovery across five Florida counties. Built for the bad season. </p>
+                    <div class="startScreen__scrollMessage scrollMessage anim fadeUp anim-delay-9">
+                        <lottie-player
+                            src="/arkeco-review/lottie/mousescroll.json"
+                            style="width: 11px; height: 16px;"
+                            background="transparent"
+                            speed="1"
+                            loop
+                            autoplay
+                        ></lottie-player>
+                        <span>Scroll to explore</span>
+                    </div>
+                </div>
+                
+                <div class="startScreen__videoWrap nav-dark anim fade anim-delay-6" id="start-video-wrap">
+                    <div class="startScreen__video" id="scrolly-video"></div>
+                </div>
+            </div>
+
+            <div class="startScreen__lowerContent" id="start-mid">
+                <h2 class="startScreen__midLabel anim halfFade">Explore Our </br>Build Process</h2>
+                <p class="startScreen__intro paragraph">
+                    <span class="line"> <span class="img-wrap"><img src="/arkeco-review/ui/onsite_node.svg" alt="Bring Your Own Power icon"></span> <span class="label-wrap">Bring Your Own Power</span></span>
+                    <span class="line">(BYOP) for your property</span>
+                    <span class="line">with ARK ECO — built to deliver</span>
+                    <span class="line">speed, reliability, and </span>
+                    <span class="line">predictable costs at scale.</span>
+                </p>
+                <p class="startScreen__intro paragraph">
+                    <span class="line">From the roof down, </span>
+                    <span class="line">and the room behind </span>
+                    <span class="line">the panel,</span>
+                    <span class="line">we build every step.</span>
+
+                </p>
+            </div>
+
+            <div class="startScreen__bottom" id="start-bottom">
+                <div class="startScreen__bottomInner">
+                    <h2 class="startScreen__bottomTitle anim phaseTitle phaseTitle--light">
+                        <span class="line"><span class="inner">Start</span></span> 
+                        <span class="line"><span class="inner">Building</span></span> 
+                        <span class="line"><span class="inner">With Us</span></span> 
+                    </h2>
+
+                    <p class="startScreen__bottomPara paragraph anim fadeUp anim-delay-5">Five acts, one property at a time. Scroll to begin, or pick a place on the map.</p>
+
+                    <span class="scrollButton startScreen__scrollButton anim fadeUp tabme" id="start-button" role="button">
+                        <span class="scrollButton__progress"></span>
+                        <img src="/arkeco-review/ui/scroll_black.svg" class="scrollButton__icon" alt="Scroll icon">
+                        <span class="scrollButton__label">Start at the storm</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    
+        
+        <div class="experience_wrap">
+
+            <div class="experience plx__front" id="main-front"></div>
+
+            <div class="experience plx__back" id="main-back"></div>
+
+            <div class="experience" id="main-static"></div>
+
+        </div>
+
+        <div class="exploreScroll" id="explore-scroll"></div>
+
+        <div class="scrolling" id="scrolling"></div>
+
+        <div class="deepDive" id="deep-dive"></div>
+
+        
+
+        <div class="window" id="window">
+            <div class="window__move plx__back">
+                <div class="window__inner ">
+                    <div class="window__media" id="media"></div>
+                    <div class="window__overlay"></div>
+                </div>
+            </div>
+        </div>
+
+        
+        
+        <script src="/arkeco-review/vendor/lenis.min.js"></script>
+
+        <script type="text/javascript" src="/arkeco-review/dist/scripts.min.js"></script>
+
+        <script src="/arkeco-review/vendor/scrolly-video.js"></script>
+        
+        <script src="/arkeco-review/vendor/lottie-player.js"></script>
+
+
+    </body>
+</html>

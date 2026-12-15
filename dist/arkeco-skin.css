@@ -1,0 +1,104 @@
+/* ARK ECO 10K polish layer.
+   The extracted engine remains the motion system; this layer owns brand, legibility,
+   interaction affordances, and responsive hardening. */
+
+:root {
+  --ark-gold: #ffc20e;
+  --ark-mint: #3fd8a0;
+  --ark-ink: #f4ecf4;
+  --ark-muted: #b9aab9;
+  --ark-surface: #261d26;
+  --ark-black: #0c0a10;
+  --ark-line: rgba(244,236,244,.22);
+}
+
+html, body { background: var(--ark-black); overflow-x: hidden; }
+*, *::before, *::after { box-sizing: border-box; }
+img, video, canvas { max-width: 100%; }
+
+.nav__logo { align-items: center; gap: 1rem; min-width: 0; }
+.nav__logo .brandMark { display: block; width: auto; height: 3.05rem; object-fit: contain; }
+.nav__logo .title { color: var(--ark-ink); letter-spacing: .02em; font-weight: 500; }
+.loadingScreen__spinner .brandMark { display: block; width: auto; height: 9rem; margin: 0 auto 1.2rem; object-fit: contain; }
+.loadingScreen__spinner p { font-size: clamp(2.5rem, 4.6vw, 4rem); line-height: 1.02; }
+
+/* The live stage mark: a small system label that changes with the phase menu. */
+#ark-stage-mark {
+  position: fixed; z-index: 40; left: 2.2rem; bottom: 1.7rem; pointer-events: none;
+  display: flex; align-items: center; gap: .65rem; color: var(--ark-muted);
+  font-size: .72rem; letter-spacing: .08em; text-transform: uppercase;
+  opacity: 0; transform: translateY(.4rem); transition: opacity .35s ease, transform .35s ease;
+}
+#ark-stage-mark::before { content: ''; width: 1.8rem; height: 1px; background: var(--ark-gold); }
+html.loaded #ark-stage-mark { opacity: .9; transform: translateY(0); }
+
+/* The extracted stylesheet's generic plus node gets ARK ECO's action colour. */
+.exploreScreen__nodeButton:focus-visible,
+.deepDive__close:focus-visible,
+#menu-icon:focus-visible,
+.scrollButton:focus-visible,
+button:focus-visible, a:focus-visible { outline: 2px solid var(--ark-gold); outline-offset: 5px; }
+.exploreScreen__nodeButton:hover { border-color: var(--ark-gold); }
+.exploreScreen__node--onsite .exploreScreen__nodePulse { border-color: var(--ark-mint); }
+
+/* Deep dives read as an inspection surface, not a generic white modal. */
+.deepDive__main { background: var(--ark-surface); color: var(--ark-ink); }
+.deepDive__color { background: var(--ark-gold) !important; }
+.deepDive__intro { color: var(--ark-muted); max-width: 48rem; }
+.deepDive__close { color: var(--ark-ink); }
+.deepDive__inner table { width: 100%; border-collapse: collapse; }
+.deepDive__inner td, .deepDive__inner th { border-bottom: 1px solid var(--ark-line); padding: .8rem .5rem; vertical-align: top; }
+.deepDive__inner td:first-child, .deepDive__inner th:first-child { color: var(--ark-gold); width: 32%; }
+
+/* Avoid min-content overflow in long spec rows and CTA labels. */
+.deepDive__inner, .scrolling__inner, .exploreScreen, .introScreen { min-width: 0; overflow-wrap: break-word; }
+.deepDive__inner p, .deepDive__inner td { max-width: 72ch; }
+
+@media (max-width: 640px) {
+  .nav__logo .brandMark { height: 2.35rem; }
+  .nav__logo .title { display: none; }
+  .loadingScreen__spinner .brandMark { height: 6.8rem; }
+  #ark-stage-mark { left: 1rem; bottom: 1rem; font-size: .62rem; }
+  .deepDive__inner td, .deepDive__inner th { padding: .7rem .25rem; font-size: .9rem; }
+  .deepDive__inner td:first-child, .deepDive__inner th:first-child { width: 38%; }
+}
+
+/* Product atlas */
+#atlas-trigger { position:fixed; z-index:45; top:1.45rem; left:50%; transform:translateX(-50%); border:1px solid rgba(244,236,244,.34); background:rgba(12,10,16,.3); color:var(--ark-ink); padding:.55rem 1rem; font:inherit; cursor:pointer; transition:background .25s,border-color .25s; }
+#atlas-trigger:hover { background:var(--ark-gold); border-color:var(--ark-gold); color:var(--ark-black); }
+#ark-atlas { position:fixed; inset:0; z-index:70; background:var(--ark-black); color:var(--ark-ink); overflow:auto; opacity:0; pointer-events:none; transform:translateY(18px); transition:opacity .35s ease,transform .45s cubic-bezier(.22,1,.36,1); }
+#ark-atlas.is-open { opacity:1; pointer-events:auto; transform:none; }
+.atlas__inner { width:min(1240px,calc(100% - 3rem)); margin:0 auto; padding:5rem 0 4rem; }
+.atlas__head { display:flex; justify-content:space-between; align-items:flex-start; gap:2rem; border-bottom:1px solid var(--ark-line); padding-bottom:2.6rem; }
+.atlas__eyebrow { color:var(--ark-gold); font-size:.72rem; letter-spacing:.11em; text-transform:uppercase; margin:0 0 1.2rem; }
+.atlas__head h2 { font-size:clamp(3rem,7vw,7.5rem); line-height:.9; font-weight:500; letter-spacing:-.04em; max-width:780px; margin:0; }
+.atlas__intro { color:var(--ark-muted); max-width:36rem; font-size:1.05rem; line-height:1.55; margin:1.6rem 0 0; }
+.atlas__close,.atlasCard__inspect,.atlasCard__jump { border:1px solid rgba(244,236,244,.32); color:var(--ark-ink); background:transparent; padding:.7rem 1rem; font:inherit; cursor:pointer; }
+.atlas__close:hover,.atlasCard__inspect:hover { background:var(--ark-gold); border-color:var(--ark-gold); color:var(--ark-black); }
+.atlas__filters { display:flex; flex-wrap:wrap; gap:.5rem; padding:1.2rem 0 2rem; }
+.atlas__filter { border:0; border-bottom:1px solid transparent; background:none; color:var(--ark-muted); padding:.55rem .15rem; margin-right:1.2rem; font:inherit; cursor:pointer; }
+.atlas__filter.is-active { color:var(--ark-gold); border-bottom-color:var(--ark-gold); }
+.atlas__grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--ark-line); border:1px solid var(--ark-line); }
+.atlasCard { background:var(--ark-black); min-width:0; }
+.atlasCard__media { position:relative; aspect-ratio:1.55; overflow:hidden; background:var(--ark-surface); }
+.atlasCard__media img { width:100%; height:100%; object-fit:cover; display:block; filter:saturate(.78) contrast(1.04); transition:transform .6s cubic-bezier(.22,1,.36,1),filter .4s; }
+.atlasCard:hover .atlasCard__media img { transform:scale(1.035); filter:saturate(1) contrast(1.06); }
+.atlasCard__media span { position:absolute; left:1rem; bottom:1rem; color:var(--ark-gold); font-size:.7rem; letter-spacing:.08em; text-transform:uppercase; }
+.atlasCard__body { padding:1.5rem 1.5rem 1.7rem; }
+.atlasCard h3 { font-size:1.8rem; font-weight:500; margin:0 0 .55rem; }
+.atlasCard__deck { font-size:1.05rem; color:var(--ark-ink); margin:.2rem 0 .8rem; }
+.atlasCard__detail { color:var(--ark-muted); line-height:1.5; max-width:55ch; margin:0 0 1rem; }
+.atlasCard__specs { display:flex; flex-wrap:wrap; gap:.45rem; margin-bottom:1.3rem; }
+.atlasCard__specs span { border-left:2px solid var(--ark-mint); padding-left:.5rem; color:var(--ark-muted); font-size:.78rem; }
+.atlasCard__actions { display:flex; gap:.6rem; flex-wrap:wrap; }
+.atlasCard__jump { border-color:transparent; color:var(--ark-gold); padding-left:.3rem; }
+.atlas__note { color:var(--ark-muted); font-size:.72rem; max-width:70ch; margin:1.5rem 0 0; }
+.ark-model { width:min(900px,calc(100% - 2rem)); height:min(720px,calc(100% - 2rem)); padding:0; border:1px solid var(--ark-line); background:var(--ark-surface); color:var(--ark-ink); }
+.ark-model::backdrop { background:rgba(12,10,16,.82); backdrop-filter:blur(8px); }
+.ark-model__head { display:flex; justify-content:space-between; padding:1rem 1.2rem; border-bottom:1px solid var(--ark-line); }
+.ark-model__head button { background:none; border:0; color:var(--ark-ink); cursor:pointer; font:inherit; }
+.ark-model model-viewer { display:block; width:100%; height:calc(100% - 94px); background:radial-gradient(circle at 50% 44%,#3b303c 0,#261d26 43%,#151118 100%); }
+.ark-model__fallback { margin:0; padding:.65rem 1rem; color:var(--ark-muted); font-size:.78rem; border-top:1px solid var(--ark-line); }
+.ark-model__fallback a { color:var(--ark-gold); }
+@media (max-width:760px) { #atlas-trigger { top:auto; bottom:1rem; left:auto; right:1rem; transform:none; } .atlas__inner { width:calc(100% - 2rem); padding-top:4rem; } .atlas__head { display:block; } .atlas__close { margin-top:1.5rem; } .atlas__grid { grid-template-columns:1fr; } .atlasCard__body { padding:1.2rem; } }
+@media (prefers-reduced-motion:reduce) { #ark-atlas,.atlasCard__media img { transition:none; } }
